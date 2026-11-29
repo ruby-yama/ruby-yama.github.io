@@ -188,6 +188,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 .newbar{display:block;position:relative;z-index:5;text-align:center;padding:9px 14px;font-size:13.5px;font-weight:700;color:#07090f;background:linear-gradient(90deg,#ffb347,#ff7a1a,#ffb347);background-size:200% 100%;animation:nbg 6s linear infinite}
 .newbar b{font:700 11px Inter;letter-spacing:.2em;margin-right:8px;padding:2px 7px;border-radius:999px;background:#07090f;color:#ffb347}@keyframes nbg{to{background-position:200% 0}}
+.newbar a{display:inline-block;color:inherit;text-decoration:none;margin:2px 14px}@media(max-width:600px){.newbar{font-size:12px;padding:7px 8px}.newbar a{white-space:nowrap;margin:2px 4px}.newbar b{font-size:9.5px;padding:2px 5px;margin-right:5px}}
 .feat{position:relative;margin:56px 0 10px;border-radius:28px;overflow:hidden;border:1px solid rgba(255,190,110,.35);background:radial-gradient(120% 120% at 85% 10%,rgba(255,140,40,.22),transparent 55%),linear-gradient(160deg,#0f2036,#0a111c 65%);box-shadow:0 30px 80px rgba(0,0,0,.45)}
 .feat .in{display:grid;grid-template-columns:1.05fr 1fr;gap:28px;align-items:center;padding:46px 44px}
 .feat .eb{display:inline-flex;align-items:center;gap:8px;font:700 12px Inter;letter-spacing:.3em;color:#ffb347}.feat .eb i{width:8px;height:8px;border-radius:50%;background:#ff7a1a;box-shadow:0 0 0 0 rgba(255,122,26,.7);animation:pls 1.6s infinite}@keyframes pls{70%{box-shadow:0 0 0 10px rgba(255,122,26,0)}100%{box-shadow:0 0 0 0 rgba(255,122,26,0)}}
@@ -205,7 +206,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </head>
 <body>
 <div class="bgfx"></div><div class="grid-lines"></div><div class="bar" id="bar"></div>
-<a class="newbar" href="/games/shipcraft/"><b>NEW</b>新作「船組みハクスラ 大航海」App Store で先行リリース中 →</a>
+<div class="newbar"><a href="/games/oparts-dive/"><b>NEW</b>OPARTS DIVE 新機体「シン」→</a><a href="/games/orange-gear/"><b>PICKUP</b>ORANGE GEAR クロ ピックアップ中（〜12/9）→</a></div>
 <header><div class="w">
   <a class="brand" href="#"><img src="img/logo.png" alt="">ruby<i>games</i></a>
   <nav><a class="nc" href="#games">GAMES</a><a href="request/">WORK</a><a class="nc" href="#contact">CONTACT</a><a class="nav-shop" href="#goods">SHOP</a></nav>
@@ -229,12 +230,12 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <section><div class="w">
   <div class="feat rv"><div class="in">
     <div class="tx">
-      <div class="eb"><i></i>NEW GAME · 先行リリース中</div>
+      <div class="eb"><i></i>NEW GAME · 配信中</div>
       <div class="ttl"><img src="img/icon_6838352120.jpg" alt="船組みハクスラ 大航海"><div><h2>船組みハクスラ<br>大航海</h2><div class="tg">HACK &amp; SLASH · VOYAGE</div></div></div>
       <div class="cp">部品を組んで、海賊を沈めて奪え。</div>
       <p class="dv">大航海で、ハクスラがやってみたい。交易もしたいし、船も自分の手で組みたい。その全部をスマホで手軽に遊べる形にするために、構想を何度も重ねて作りました。いちばん力を入れた新作です。</p>
       <div class="pts"><span>船のマスに部品を組む</span><span>奪った部品で強くなるハクスラ</span><span>実在の45港で交易</span><span>巨大な主との討伐戦</span><span>対人戦</span></div>
-      <div class="hbt"><a class="btn o big" href="https://apps.apple.com/jp/app/id6838352120" target="_blank" rel="noopener">App Store で遊ぶ（先行リリース中）</a> <a class="btn s big" href="/games/shipcraft/">くわしく見る・プレビュー動画</a></div>
+      <div class="hbt"><a class="btn o big" href="https://apps.apple.com/jp/app/id6838352120" target="_blank" rel="noopener">App Store で無料で遊ぶ</a> <a class="btn s big" href="/games/shipcraft/">くわしく見る・プレビュー動画</a></div>
     </div>
     <div class="ph"><img class="a" src="games/shipcraft/s2.jpg" alt="" loading="lazy"><img class="b" src="games/shipcraft/s1.jpg" alt="" loading="lazy"><img class="c" src="games/shipcraft/s4.jpg" alt="" loading="lazy"></div>
   </div></div>
@@ -271,7 +272,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 const G=[
  {id:'6834894960',sl:'orange-gear',n:'ORANGE GEAR ― OPARTS ZERO',t:'STRATEGY RPG',d:'指でつまんで動かし、味方ふたりで敵を「はさむ」。体のマスに部品を組んで戦うバトルRPG。',gd:1,r:[4,5]},
  {id:'6824476093',sl:'oparts-dive',n:'OPARTS DIVE',t:'ROGUELITE',d:'古代遺跡に眠るオーパーツを求めて、ロボットで地下へ潜るローグライト。部品の並べ方で強さが変わる。',gd:1,r:[4.7,87]},
- {id:'6838352120',sl:'shipcraft',n:'船組みハクスラ 大航海',t:'HACK & SLASH',d:'船のマスに大砲や帆を組み、海賊を沈めて部品を奪う。交易もカスタマイズも全部入りの、大航海ハクスラ。',soon:1},
+ {id:'6838352120',sl:'shipcraft',n:'船組みハクスラ 大航海',t:'HACK & SLASH',d:'船のマスに大砲や帆を組み、海賊を沈めて部品を奪う。交易もカスタマイズも全部入りの、大航海ハクスラ。'},
  {id:'6832594465',sl:'sandwich-street',n:'サンドイッチ通り',t:'SIMULATION',d:'パンに具を重ねて、自分だけのサンドを作る。重ねる順番で味が変わる、お店そだてのゲーム。',gd:1},
  {id:'6831505200',sl:'yohaku',n:'YOHAKU ヨハク',t:'PUZZLE BATTLE',d:'古い図書館の本からあふれたインクの怪物を、パネルをそろえて消していく。'},
  {id:'6824533269',sl:'ukiyo-strings',n:'UKIYO STRINGS',t:'RHYTHM',d:'狐面の少女と、三味線の3本の弦を弾く。和とサイバーのリズムゲーム。'},
