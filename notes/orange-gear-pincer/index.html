@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORANGE GEAR のはさみ撃ち入門――1手で何人動かすかを考える｜rubygames</title>
+<meta name="description" content="ORANGE GEAR の戦いの基本「はさみ撃ち」と「連携」、敵の予告を読むコツを、作った本人が説明します。">
+<link rel="canonical" href="https://rubygames.net/notes/orange-gear-pincer/">
+<meta property="og:type" content="article"><meta property="og:title" content="ORANGE GEAR のはさみ撃ち入門――1手で何人動かすかを考える"><meta property="og:description" content="ORANGE GEAR の戦いの基本「はさみ撃ち」と「連携」、敵の予告を読むコツを、作った本人が説明します。"><meta property="og:image" content="https://rubygames.net/img/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<style>body{margin:0;background:#07090f;color:#e8ecf3;font-family:system-ui,-apple-system,'Hiragino Sans',sans-serif;line-height:1.95}
+.w{max-width:760px;margin:0 auto;padding:36px 20px 80px}a{color:#ff9a4a}
+.crumb{font-size:13px;color:#8b96a8}.crumb a{color:#8b96a8}
+h1{font-size:26px;line-height:1.45;margin:18px 0 8px}
+.meta{font-size:13px;color:#8b96a8;margin-bottom:26px}
+h2{font-size:19px;margin-top:38px;padding-left:10px;border-left:4px solid #ff7a1a}
+p,li{color:#cdd4de;font-size:15.5px}ul{padding-left:1.3em}
+.card{display:block;padding:16px 18px;margin:12px 0;border:1px solid rgba(255,255,255,.1);border-radius:6px;text-decoration:none;color:#e8ecf3}
+.card b{display:block;font-size:16px;margin-bottom:4px}.card span{font-size:13px;color:#8b96a8}
+.go{margin-top:34px;padding:16px 18px;border:1px solid rgba(255,122,26,.35);border-radius:6px}
+.more{margin-top:44px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
+footer{margin-top:50px;font-size:13px;color:#8b96a8}</style>
+<meta name="google-adsense-account" content="ca-pub-1672050563696371">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1672050563696371" crossorigin="anonymous"></script>
+</head><body><div class="w">
+<p class="crumb"><a href="/">rubygames</a> ＞ <a href="/notes/">開発ノート</a></p>
+<h1>ORANGE GEAR のはさみ撃ち入門――1手で何人動かすかを考える</h1>
+<div class="meta">2026/12/10　文：ruby-yama</div>
+<p>ORANGE GEAR は、6×8 のマス目の上で味方をつまんで動かし、敵を前後や左右からはさんで攻撃するゲームです。動かせるのは1手に1人だけですが、その1手でどれだけ多くの味方を攻撃に参加させられるかで、戦いの流れが大きく変わります。</p>
+<h2>はさむ2人と、つながる仲間</h2>
+<p>敵をはさむと、はさんだ2人が攻撃します。さらに、はさんだ2人とたてかよこにつながっている味方も「連携」として一緒に攻撃します。連携の威力は少し下がりますが、人数が増えるほど合計のダメージは大きくなります。</p>
+<p>なので、ねらう形は「はさむ2人のどちらかの後ろに、仲間が1列に並んでいる」状態です。味方が散らばっていると、はさめても2人分の攻撃にしかなりません。戦いの最初の数手は、敵を攻撃するより、味方をなるべくつながった形に寄せる方が、あとで大きな一撃になります。</p>
+<h2>動かす道で入れかわる</h2>
+<p>つまんだ味方を動かすと、通り道にいる味方と場所を入れかえながら進みます。これを使うと、1手で2人の位置を変えることができます。はさみたい敵の向こう側に行きたいけれど、味方が道をふさいでいる、というときは、むしろ通り道の味方を目的の場所に押し出すつもりで動かしてみてください。</p>
+<h2>赤いマスは次の敵の攻撃</h2>
+<p>盤の上で赤く光っているマスは、次の敵の番で攻撃が来る場所です。敵は「動く番」と「攻める番」を分けているので、予告どおりに攻撃してきます。攻撃をする前に、まず自分の味方が赤いマスに残っていないかを見るのが大事です。</p>
+<p>体力が少ない味方は、攻撃に参加させるより、赤いマスの外へ逃がす方が結果的に勝ちに近づくことが多いです。逆に、守りの得意な仲間は、あえて赤いマスに立たせて、ほかの仲間をかばわせる使い方もできます。</p>
+<h2>弱点と部品の相性</h2>
+<p>武器には「斬」「打」「射」の3つの種類があり、敵によって効きやすい種類と効きにくい種類があります。効きやすい種類で当てると1.5倍、効きにくい種類だと半分になります。最初は敵の弱点がわからず「？」になっていますが、一度当ててみると記録されます。</p>
+<p>同じ敵に何度も負けるときは、編成の画面で武器の種類を見直してみてください。体の大きさや出力の上限があるので、全部の種類を積むことはできません。行き先の敵に合わせて部品を組みかえるのが、このゲームの準備の楽しさだと思っています。</p>
+<h2>すみと囲みも覚えておく</h2>
+<p>敵が盤のすみにいるときは、横と縦の2人ではさむことができます。さらに、敵が壁ぎわに固まってしまったときは、まわりのマスを全部味方で埋めると「包囲」になり、まとめて攻撃できます。はさめない形に見えても、囲めば攻撃できる、ということを覚えておくと詰みにくくなります。</p>
+<h2>まとめ</h2>
+<ul>
+<li>最初の数手は味方をつながった形に寄せる</li>
+<li>はさむ2人の後ろに仲間を並べて連携を増やす</li>
+<li>赤いマスを見てから攻める</li>
+<li>勝てない敵は武器の種類を変えてみる</li>
+</ul>
+<p>この4つを意識するだけで、同じ編成でもずっと楽に勝てるようになります。</p>
+<div class="go">このゲームについて：<a href="/games/orange-gear/">ORANGE GEAR のページ</a>（遊び方・攻略もこちらから）</div>
+<div class="more"><b>ほかの記事</b>
+<a class="card" href="/notes/oparts-circuits/"><b>OPARTS DIVE の「回路」の考え方――部品を並べる順番で強さが変わる理由</b><span>OPARTS DIVE の編成で一番大事な「となり合わせ」と「回路」について、作った本人が考え方を説明します。</span></a>
+<a class="card" href="/notes/shipcraft-start/"><b>船組みハクスラ 大航海の序盤ガイド――海の主を見つけるまでの流れ</b><span>船組みハクスラ 大航海で最初につまずきやすい「海の主の探し方」と交易・依頼の使い方を説明します。</span></a>
+<a class="card" href="/notes/haigo-breeding/"><b>配合図書館の配合の考え方――才能と世代をどう残すか</b><span>配合図書館で強い仲間を作るための「配合」の考え方を、作った本人が説明します。</span></a>
+</div>
+<footer>運営：ruby-yama（rubygames）　／　<a href="/about/">運営者情報</a>　／　<a href="/privacy/">プライバシーポリシー</a>　／　<a href="/request/">お問い合わせ</a></footer></div></body></html>

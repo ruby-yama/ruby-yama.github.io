@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OPARTS DIVE の「回路」の考え方――部品を並べる順番で強さが変わる理由｜rubygames</title>
+<meta name="description" content="OPARTS DIVE の編成で一番大事な「となり合わせ」と「回路」について、作った本人が考え方を説明します。">
+<link rel="canonical" href="https://rubygames.net/notes/oparts-circuits/">
+<meta property="og:type" content="article"><meta property="og:title" content="OPARTS DIVE の「回路」の考え方――部品を並べる順番で強さが変わる理由"><meta property="og:description" content="OPARTS DIVE の編成で一番大事な「となり合わせ」と「回路」について、作った本人が考え方を説明します。"><meta property="og:image" content="https://rubygames.net/img/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<style>body{margin:0;background:#07090f;color:#e8ecf3;font-family:system-ui,-apple-system,'Hiragino Sans',sans-serif;line-height:1.95}
+.w{max-width:760px;margin:0 auto;padding:36px 20px 80px}a{color:#ff9a4a}
+.crumb{font-size:13px;color:#8b96a8}.crumb a{color:#8b96a8}
+h1{font-size:26px;line-height:1.45;margin:18px 0 8px}
+.meta{font-size:13px;color:#8b96a8;margin-bottom:26px}
+h2{font-size:19px;margin-top:38px;padding-left:10px;border-left:4px solid #ff7a1a}
+p,li{color:#cdd4de;font-size:15.5px}ul{padding-left:1.3em}
+.card{display:block;padding:16px 18px;margin:12px 0;border:1px solid rgba(255,255,255,.1);border-radius:6px;text-decoration:none;color:#e8ecf3}
+.card b{display:block;font-size:16px;margin-bottom:4px}.card span{font-size:13px;color:#8b96a8}
+.go{margin-top:34px;padding:16px 18px;border:1px solid rgba(255,122,26,.35);border-radius:6px}
+.more{margin-top:44px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
+footer{margin-top:50px;font-size:13px;color:#8b96a8}</style>
+<meta name="google-adsense-account" content="ca-pub-1672050563696371">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1672050563696371" crossorigin="anonymous"></script>
+</head><body><div class="w">
+<p class="crumb"><a href="/">rubygames</a> ＞ <a href="/notes/">開発ノート</a></p>
+<h1>OPARTS DIVE の「回路」の考え方――部品を並べる順番で強さが変わる理由</h1>
+<div class="meta">2026/12/10　文：ruby-yama</div>
+<p>OPARTS DIVE は、機体の「コア」と呼ばれるマス目に形のちがう部品を詰めて、遺跡の奥へ潜っていくゲームです。戦闘そのものは自動で進むので、遊ぶ人の仕事はほとんど「何をどこに置くか」を決めることになります。この記事では、作った本人として、編成を考えるときに見てほしい順番を書いておきます。</p>
+<h2>まず「数字」ではなく「となり」を見る</h2>
+<p>部品の説明には威力や間隔といった数字が並んでいます。もちろん数字も大事ですが、このゲームで一番差がつくのは、部品どうしがとなり合っているかどうかです。たとえば補助の部品の多くは「となりの武器の威力を上げる」「となりの武器の撃つ間隔を短くする」といった効果を持っています。同じ部品を持っていても、武器から離れた場所に置くと何も起きません。</p>
+<p>編成の画面では、効果がつながっている部品どうしの間に線が出ます。線が出ていない補助部品は、ただマスを使っているだけです。新しい部品を拾ったら、まず「この部品はだれのとなりにいると働くのか」を説明文で確かめてみてください。</p>
+<h2>回路は「決まった並び」のごほうび</h2>
+<p>回路は、決まった種類の部品を決まった形で並べたときに成立する特別な効果です。成立すると名前が出て、図鑑に記録されます。最初から全部の条件を見せていないのは、自分で見つけたときの気持ちよさを残したかったからです。図鑑には、まだ見つけていない回路のヒントだけが出ます。</p>
+<p>回路をねらうときのコツは、コアの真ん中を空けておくことです。回路の多くは3つ以上の部品がつながる形なので、角から埋めていくと、あとで形が入らなくなります。大きい部品を角に、小さい部品と補助を真ん中寄りに置くと、組み直しが楽になります。</p>
+<h2>機体ごとに得意な並びがある</h2>
+<p>機体はそれぞれコアの形と特徴がちがいます。マスの多い機体は部品をたくさん積めますが、そのぶん補助の置き場所に悩みます。マスの少ない機体は、少ない部品で効果を重ねる組み方が向いています。機体ごとに、その機体でしか成立しない回路もあります。同じ部品でも、機体を変えると最適な並びが変わるのが、このゲームの一番の遊びどころだと思っています。</p>
+<h2>硬くするだけでは勝てないようにした理由</h2>
+<p>開発の途中で、装甲とシールドを積めるだけ積むと、どんな相手にも負けない形が見つかりました。待っていれば勝てる戦いは、見ていて楽しくありません。そこで、戦闘が長引くと敵の攻撃がだんだん強くなる「侵食」という決まりを入れました。また、敵の装甲がどれだけ厚くても、攻撃の4割は必ず通るようにしています。</p>
+<p>つまり、守りを固めるのは悪いことではありませんが、どこかで攻めに切りかえる必要があります。強敵やボスに負けたときは、守りの部品を1つ減らして、武器かその補助を1つ足してみてください。それだけで勝てることがよくあります。</p>
+<h2>迷ったときの順番</h2>
+<ul>
+<li>武器を2〜3個、コアの真ん中寄りに置く</li>
+<li>それぞれの武器のとなりに、効果のある補助を置く（線が出るか確かめる）</li>
+<li>空いたマスに守りの部品を置く</li>
+<li>戦闘が長引いて負けるなら守りを1つ減らし、攻めを1つ足す</li>
+</ul>
+<p>この順番で組むと、大きく外れることはありません。そこから回路を探したり、機体を変えたりして、自分だけの形を見つけてもらえたらうれしいです。</p>
+<div class="go">このゲームについて：<a href="/games/oparts-dive/">OPARTS DIVE のページ</a>（遊び方・攻略もこちらから）</div>
+<div class="more"><b>ほかの記事</b>
+<a class="card" href="/notes/orange-gear-pincer/"><b>ORANGE GEAR のはさみ撃ち入門――1手で何人動かすかを考える</b><span>ORANGE GEAR の戦いの基本「はさみ撃ち」と「連携」、敵の予告を読むコツを、作った本人が説明します。</span></a>
+<a class="card" href="/notes/shipcraft-start/"><b>船組みハクスラ 大航海の序盤ガイド――海の主を見つけるまでの流れ</b><span>船組みハクスラ 大航海で最初につまずきやすい「海の主の探し方」と交易・依頼の使い方を説明します。</span></a>
+<a class="card" href="/notes/haigo-breeding/"><b>配合図書館の配合の考え方――才能と世代をどう残すか</b><span>配合図書館で強い仲間を作るための「配合」の考え方を、作った本人が説明します。</span></a>
+</div>
+<footer>運営：ruby-yama（rubygames）　／　<a href="/about/">運営者情報</a>　／　<a href="/privacy/">プライバシーポリシー</a>　／　<a href="/request/">お問い合わせ</a></footer></div></body></html>
