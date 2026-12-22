@@ -226,7 +226,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <h1><span class="ln"><span class="gr">遊べるゲームと、</span></span><span class="ln"><span>そのグッズ。</span></span></h1>
     <p class="lead">ruby-yama のスマホゲームです。どれも App Store で無料で遊べます。グッズは SUZURI で。</p>
     <div class="icons" id="icons"></div>
-    <div class="hbt"><a class="btn p big" href="#games">ゲームを見る</a><a class="btn o big" href="https://suzuri.jp/zatugaku_Ruby" target="_blank" rel="noopener">グッズを買う（SUZURI）</a></div>
+    <div class="hbt"><a class="btn p big" href="#games">ゲームを見る</a><a class="btn s big" href="#apps">アプリを見る</a><a class="btn o big" href="https://suzuri.jp/zatugaku_Ruby" target="_blank" rel="noopener">グッズを買う（SUZURI）</a></div>
     <div class="stats"><div><b data-count="13">0</b>配信中のアプリ</div><div><b><em>★</em><span data-count="4.7" data-dec="1">0</span></b>OPARTS DIVE（87件）</div><div><b>FREE</b>すべて無料で遊べる</div></div>
   </div>
   <div class="wall" aria-hidden="true"><div class="mask"><div class="tilt" id="wall"></div></div></div>
@@ -302,7 +302,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </div></section>
 
 <section id="apps"><div class="w">
-  <div class="sh rv"><div><div class="num">02 / APPS</div><h2>APPS</h2></div><span>ゲームではないアプリ・SNSとユーティリティ</span></div>
+  <div class="sh rv"><div><div class="num">02 / APPS</div><h2>APPS</h2></div><span>ゲームではないアプリ（SNS・ユーティリティ）</span></div>
   <div class="grid" id="agrid"></div>
 </div></section>
 
@@ -323,7 +323,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 <footer id="contact"><div class="w">
   <div id="glist"><a href="/games/bloodsand/">BLOODSAND ― 血砂の剣闘士</a>　<a href="/games/majobro/">マジョブロ</a>　<a href="/games/orange-gear/">ORANGE GEAR ― OPARTS ZERO</a>　<a href="/games/oparts-dive/">OPARTS DIVE</a>　<a href="/games/haigo/">配合図書館</a>　<a href="/games/evo-bite/">EVO BITE</a>　<a href="/games/sandwich-street/">サンドイッチ通り</a>　<a href="/games/yohaku/">YOHAKU ヨハク</a>　<a href="/games/ukiyo-strings/">UKIYO STRINGS</a>　<a href="/games/fuwari-puzzle/">ふわりの雑学パズル</a></div>
-  <div id="alist">アプリ：<a href="/apps/plamocho/">プラモ帖 HANGAR</a>　<a href="/apps/storage-osouji/">ストレージおそうじ</a></div>
+  <div id="alist">アプリ：<a href="/apps/plamocho/">プラモ帖 HANGAR（SNS）</a>　<a href="/apps/storage-osouji/">ストレージおそうじ（ユーティリティ）</a></div>
   <div>お問い合わせ：<a href="mailto:hello@rubygames.net">hello@rubygames.net</a>　／　<a href="request/" style="color:#ff7a1a">お仕事・コラボのご依頼はこちら</a></div>
   <div><a href="/privacy/">プライバシーポリシー</a>　© rubygames / ruby-yama</div>
 </div><div class="w" style="margin-top:10px"><a href="notes/">開発ノート</a>　／　<a href="about/">運営者情報</a>　／　<a href="privacy/">プライバシーポリシー</a></div></footer>
@@ -346,8 +346,8 @@ const G=[
 ];
 // ゲームではないアプリ（SNS・ユーティリティ）。ゲームの一覧・壁・帯には入れない
 const A=[
- {id:'6849146552',sl:'plamocho',n:'プラモ帖 HANGAR',t:'PLAMO SNS',d:'プラモデル・ジオラマの完成品と製作記を見せ合うアプリ。積みプラは箱を撮るだけで記録帳へ。見るのも載せるのも無料。'},
- {id:'6825566599',sl:'storage-osouji',n:'ストレージおそうじ',t:'UTILITY',d:'写真と動画を整理して、iPhone の「ストレージがいっぱい」を解決。すべての機能が無料。'}
+ {id:'6849146552',sl:'plamocho',n:'プラモ帖 HANGAR',t:'SNS',k:'SNS アプリ',d:'プラモデル・ジオラマの完成品と製作記を見せ合うアプリ。積みプラは箱を撮るだけで記録帳へ。見るのも載せるのも無料。'},
+ {id:'6825566599',sl:'storage-osouji',n:'ストレージおそうじ',t:'UTILITY',k:'ユーティリティ アプリ',d:'写真と動画を整理して、iPhone の「ストレージがいっぱい」を解決。すべての機能が無料。'}
 ];
 const st=id=>'https://apps.apple.com/jp/app/id'+id;
 const $=id=>document.getElementById(id);
@@ -372,7 +372,7 @@ $('grid').innerHTML=G.map((g,i)=>`<div class="g rv" style="--d:${(i%3)*.08}s">
 $('agrid').innerHTML=A.map((g,i)=>`<div class="g rv" style="--d:${(i%3)*.08}s">
  <a class="sc" href="/apps/${g.sl}/" aria-label="${g.n}"><div class="bg" style="background-image:url(img/w/${g.sl}_1.webp)"></div>
   <img class="ph a" src="img/w/${g.sl}_2.webp" alt="" loading="lazy"><img class="ph b" src="img/w/${g.sl}_1.webp" alt="" loading="lazy"><img class="ph c" src="img/w/${g.sl}_3.webp" alt="" loading="lazy"></a>
- <div class="b"><div class="top"><img src="img/icon_${g.id}.jpg" alt="" loading="lazy"><div><div class="tag">${g.t}</div><h3><a href="/apps/${g.sl}/">${g.n}</a></h3></div></div>
+ <div class="b"><div class="top"><img src="img/icon_${g.id}.jpg" alt="" loading="lazy"><div><div class="tag">${g.t}</div><h3><a href="/apps/${g.sl}/">${g.n}</a><span style='display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;border:1px solid #ff7a1a;color:#ff7a1a;font:700 11px/1.6 "Zen Kaku Gothic New",sans-serif;letter-spacing:.04em;vertical-align:middle'>${g.k}</span></h3></div></div>
  <p>${g.d}</p>
  <div class="bt"><a class="btn p" href="${st(g.id)}" target="_blank" rel="noopener">App Store</a><a class="btn s" href="/apps/${g.sl}/">くわしく</a>${g.sl==='storage-osouji'?`<a class="btn s" href="/apps/${g.sl}/guide/">使い方</a>`:''}</div></div>
 </div>`).join('');
