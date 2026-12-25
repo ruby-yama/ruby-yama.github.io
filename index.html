@@ -200,6 +200,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .feat .ph{position:relative;height:520px}.feat .ph img,.feat .ph video{position:absolute;width:44%;border-radius:20px;border:2px solid rgba(255,210,140,.5);box-shadow:0 20px 50px rgba(0,0,0,.6)}
 .feat .ph .a{left:2%;top:40px;transform:rotate(-7deg)}.feat .ph .b{left:28%;top:0;z-index:2;width:46%}.feat .ph .c{right:0;top:52px;transform:rotate(7deg)}
 @media(max-width:820px){.feat .in{grid-template-columns:1fr;padding:30px 22px}.feat .ph{height:min(96vw,460px);order:-1}}
+.feat.wd{margin-top:34px}.feat.wd .ph{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px}.feat.wd .ph img,.feat.wd .ph video{position:static;width:100%;transform:none;display:block;border-radius:14px}.feat.wd .ph .b{grid-column:1/3;width:100%}@media(max-width:820px){.feat.wd .ph{height:auto}}
 #events[hidden],.evg[hidden],.evc[hidden]{display:none}
 .evt .eb{display:inline-flex;align-items:center;gap:8px;font:700 12px Inter;letter-spacing:.3em;color:#ffb347}.evt .eb i{width:8px;height:8px;border-radius:50%;background:#ff7a1a}.evt h2{margin:10px 0 0;font-size:clamp(26px,3.6vw,40px);line-height:1.3}
 .evg{margin-top:34px}.evh{display:flex;align-items:center;gap:14px;margin-bottom:16px}.evh img{width:52px;height:52px;border-radius:13px}.evh h3{margin:0;font-size:20px;line-height:1.3}.evh span{font-size:13px;color:var(--mut)}
@@ -214,7 +215,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </head>
 <body>
 <div class="bgfx"></div><div class="grid-lines"></div><div class="bar" id="bar"></div>
-<!--evbar--><div class="newbar" id="evbar"><a href="/games/bloodsand/"><b>NEW</b>新作「BLOODSAND ― 血砂の剣闘士」配信開始！ →</a><a href="/games/majobro/"><b>NEW</b>新作「マジョブロ」配信開始！ →</a><a href="/games/evo-bite/"><b>NEW</b>新作「EVO BITE」配信開始！ →</a></div><script src="/events.js"></script><!--/evbar-->
+<!--evbar--><div class="newbar" id="evbar"><a href="/games/oparts-frame/"><b>NEW</b>新作「OPARTS FRAME」配信開始！ →</a><a href="/games/bloodsand/"><b>NEW</b>新作「BLOODSAND ― 血砂の剣闘士」配信開始！ →</a><a href="/games/majobro/"><b>NEW</b>新作「マジョブロ」配信開始！ →</a><a href="/games/evo-bite/"><b>NEW</b>新作「EVO BITE」配信開始！ →</a></div><script src="/events.js"></script><!--/evbar-->
 <header><div class="w">
   <a class="brand" href="#"><img src="img/logo.png" alt="">ruby<i>games</i></a>
   <nav><a class="nc" href="#games">GAMES</a><a href="notes/">NOTES</a><a href="request/">WORK</a><a class="nc" href="#contact">CONTACT</a><a class="nav-shop" href="#goods">SHOP</a></nav>
@@ -227,13 +228,27 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <p class="lead">ruby-yama のスマホゲームです。どれも App Store で無料で遊べます。グッズは SUZURI で。</p>
     <div class="icons" id="icons"></div>
     <div class="hbt"><a class="btn p big" href="#games">ゲームを見る</a><a class="btn o big" href="https://suzuri.jp/zatugaku_Ruby" target="_blank" rel="noopener">グッズを買う（SUZURI）</a></div>
-    <div class="stats"><div><b data-count="13">0</b>配信中のアプリ</div><div><b><em>★</em><span data-count="4.7" data-dec="1">0</span></b>OPARTS DIVE（87件）</div><div><b>FREE</b>すべて無料で遊べる</div></div>
+    <div class="stats"><div><b data-count="14">0</b>配信中のアプリ</div><div><b><em>★</em><span data-count="4.7" data-dec="1">0</span></b>OPARTS DIVE（87件）</div><div><b>FREE</b>すべて無料で遊べる</div></div>
   </div>
   <div class="wall" aria-hidden="true"><div class="mask"><div class="tilt" id="wall"></div></div></div>
   <div class="scroll-hint">SCROLL<i></i></div>
 </div>
 
 <div class="ticker" aria-hidden="true"><div class="tr" id="tick"></div></div>
+
+<section id="newgame"><div class="w">
+  <div class="feat wd rv"><div class="in">
+    <div class="tx">
+      <div class="eb"><i></i>NEW GAME · 配信開始</div>
+      <div class="ttl"><img src="img/icon_6836345112.jpg" alt="OPARTS FRAME"><div><h2>OPARTS FRAME</h2><div class="tg">MECH ACTION · PIXEL ART</div></div></div>
+      <div class="cp">部品を組んで、遺跡に潜れ。</div>
+      <p class="dv">OPARTS DIVE の世界を、自分の手で動かすロボットアクション。部品を詰めこんで機体を組み、潜るたびに形が変わる遺跡へ。走る、跳ぶ、撃つ、斬る、変形する。奥では巨大な番人が待っています。</p>
+      <div class="pts"><span>部品を詰めて機体を組む</span><span>潜るたびに変わる遺跡</span><span>巨大な番人</span><span>飛行形態に変形</span><span>負けても部品は残る</span></div>
+      <div class="hbt"><a class="btn o big" href="https://rg-go.ruby-yama.workers.dev/of/web-home" target="_blank" rel="noopener">App Store で無料で遊ぶ</a> <a class="btn s big" href="/games/oparts-frame/">くわしく見る・プレビュー動画</a></div>
+    </div>
+    <div class="ph"><video class="b" src="games/oparts-frame/pv.mp4" poster="games/oparts-frame/pv.jpg" autoplay muted loop playsinline preload="metadata" aria-label="OPARTS FRAME のプレビュー動画"></video><img class="a" src="games/oparts-frame/s1.jpg" alt="" loading="lazy"><img class="c" src="games/oparts-frame/s4.jpg" alt="" loading="lazy"></div>
+  </div></div>
+</div></section>
 
 <!--events--><section id="events"><div class="w">
   <div class="evt"><div class="eb"><i></i>NOW ON</div><h2>いま開催中のイベント</h2></div>
@@ -317,7 +332,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </div></section>
 
 <footer id="contact"><div class="w">
-  <div id="glist"><a href="/games/plamocho/">プラモ帖 HANGAR</a>　<a href="/games/bloodsand/">BLOODSAND ― 血砂の剣闘士</a>　<a href="/games/majobro/">マジョブロ</a>　<a href="/games/orange-gear/">ORANGE GEAR ― OPARTS ZERO</a>　<a href="/games/oparts-dive/">OPARTS DIVE</a>　<a href="/games/haigo/">配合図書館</a>　<a href="/games/evo-bite/">EVO BITE</a>　<a href="/games/sandwich-street/">サンドイッチ通り</a>　<a href="/games/yohaku/">YOHAKU ヨハク</a>　<a href="/games/ukiyo-strings/">UKIYO STRINGS</a>　<a href="/games/fuwari-puzzle/">ふわりの雑学パズル</a>　<a href="/games/storage-osouji/">ストレージおそうじ</a></div>
+  <div id="glist"><a href="/games/oparts-frame/">OPARTS FRAME</a>　<a href="/games/plamocho/">プラモ帖 HANGAR</a>　<a href="/games/bloodsand/">BLOODSAND ― 血砂の剣闘士</a>　<a href="/games/majobro/">マジョブロ</a>　<a href="/games/orange-gear/">ORANGE GEAR ― OPARTS ZERO</a>　<a href="/games/oparts-dive/">OPARTS DIVE</a>　<a href="/games/haigo/">配合図書館</a>　<a href="/games/evo-bite/">EVO BITE</a>　<a href="/games/sandwich-street/">サンドイッチ通り</a>　<a href="/games/yohaku/">YOHAKU ヨハク</a>　<a href="/games/ukiyo-strings/">UKIYO STRINGS</a>　<a href="/games/fuwari-puzzle/">ふわりの雑学パズル</a>　<a href="/games/storage-osouji/">ストレージおそうじ</a></div>
   <div>お問い合わせ：<a href="mailto:hello@rubygames.net">hello@rubygames.net</a>　／　<a href="request/" style="color:#ff7a1a">お仕事・コラボのご依頼はこちら</a></div>
   <div><a href="/privacy/">プライバシーポリシー</a>　© rubygames / ruby-yama</div>
 </div><div class="w" style="margin-top:10px"><a href="notes/">開発ノート</a>　／　<a href="about/">運営者情報</a>　／　<a href="privacy/">プライバシーポリシー</a></div></footer>
@@ -326,6 +341,7 @@ footer .w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <script>
 const GDS=['fuwari-puzzle','oparts-dive','orange-gear','sandwich-street','storage-osouji','ukiyo-strings','yohaku']; // 遊び方のページがあるゲーム（無いゲームにボタンを出さない）
 const G=[
+ {id:'6836345112',sl:'oparts-frame',n:'OPARTS FRAME',t:'MECH ACTION',d:'部品を詰めこんで機体を組み、潜るたびに変わる遺跡へ。走る・跳ぶ・撃つ・斬る・変形する、横スクロールのドット絵ロボットアクション。'},
  {id:'6849146552',sl:'plamocho',n:'プラモ帖 HANGAR',t:'PLAMO SNS',d:'プラモデル・ジオラマの完成品と製作記を見せ合うアプリ。積みプラは箱を撮るだけで記録帳へ。見るのも載せるのも無料。'},
  {id:'6843049470',sl:'bloodsand',n:'BLOODSAND ― 血砂の剣闘士',t:'ARENA BATTLE',d:'装備を付けかえると見た目も技も変わる、ドット絵の剣闘士の1対1。壁がせまる闘技場で、はじき飛ばして壁にたたきつけろ。'},
  {id:'6842382376',sl:'majobro',n:'マジョブロ',t:'PHYSICS PUZZLE',d:'魔女の魔法で、浮島の城をガラガラくずす物理パズル。狙う場所で崩れ方が変わり、魔女の順番で連携が決まる。'},
