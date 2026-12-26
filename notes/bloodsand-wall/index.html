@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BLOODSAND の「迫る壁」――1対1の決闘を長引かせないための仕掛け｜rubygames</title>
+<meta name="description" content="ドット絵の剣闘士が1対1で戦う BLOODSAND で、だんだん狭くなる闘技場と装備の考え方を書きました。">
+<link rel="canonical" href="https://rubygames.net/notes/bloodsand-wall/">
+<meta property="og:type" content="article"><meta property="og:title" content="BLOODSAND の「迫る壁」――1対1の決闘を長引かせないための仕掛け"><meta property="og:description" content="ドット絵の剣闘士が1対1で戦う BLOODSAND で、だんだん狭くなる闘技場と装備の考え方を書きました。"><meta property="og:image" content="https://rubygames.net/img/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<style>body{margin:0;background:#07090f;color:#e8ecf3;font-family:system-ui,-apple-system,'Hiragino Sans',sans-serif;line-height:1.95}
+.w{max-width:760px;margin:0 auto;padding:36px 20px 80px}a{color:#ff9a4a}
+.crumb{font-size:13px;color:#8b96a8}.crumb a{color:#8b96a8}
+h1{font-size:26px;line-height:1.45;margin:18px 0 8px}
+.meta{font-size:13px;color:#8b96a8;margin-bottom:26px}
+h2{font-size:19px;margin-top:38px;padding-left:10px;border-left:4px solid #ff7a1a}
+p,li{color:#cdd4de;font-size:15.5px}ul{padding-left:1.3em}
+.card{display:block;padding:16px 18px;margin:12px 0;border:1px solid rgba(255,255,255,.1);border-radius:6px;text-decoration:none;color:#e8ecf3}
+.card b{display:block;font-size:16px;margin-bottom:4px}.card span{font-size:13px;color:#8b96a8}
+.go{margin-top:34px;padding:16px 18px;border:1px solid rgba(255,122,26,.35);border-radius:6px}
+.more{margin-top:44px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
+footer{margin-top:50px;font-size:13px;color:#8b96a8}</style>
+<meta name="google-adsense-account" content="ca-pub-1672050563696371">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1672050563696371" crossorigin="anonymous"></script>
+</head><body><div class="w">
+<p class="crumb"><a href="/">rubygames</a> ＞ <a href="/notes/">開発ノート</a></p>
+<h1>BLOODSAND の「迫る壁」――1対1の決闘を長引かせないための仕掛け</h1>
+<div class="meta">2026/12/26　文：ruby-yama</div>
+<p>BLOODSAND は、ドット絵の剣闘士を装備で着飾り、闘技場で1対1の決闘をくり返すゲームです。戦いそのものは自動で進み、遊ぶ人は装備を選んで剣闘士を強くしていきます。装備を付けかえると、ドット絵の見た目もそのまま変わります。この記事では、決闘をおもしろくするために入れた「迫る壁」について書いておきます。</p>
+<h2>何もしないと、戦いが終わらない</h2>
+<p>最初に作ったとき、守りの固い装備どうしを戦わせると、おたがいの体力がなかなか減らず、いつまでも戦いが終わらないことがありました。見ている側も退屈ですし、守りを固めるだけが正解になってしまいます。</p>
+<p>そこで、戦いが始まって少したつと、闘技場の左右の壁がだんだん内側へ迫ってくるようにしました。逃げ回る場所がなくなり、壁際に追いつめられた剣闘士は、相手の攻撃で壁にたたきつけられます。勢いよく壁にぶつかると、それだけで大きなダメージになります。</p>
+<h2>壁があると、装備の意味が変わる</h2>
+<p>壁が迫ってくることで、装備の選び方にも幅が出ました。</p>
+<ul>
+<li>相手を大きくはじき飛ばす武器は、壁にたたきつけて大ダメージをねらえる</li>
+<li>素早い装備は、壁に追いつめられる前に回りこみやすい</li>
+<li>重い鎧は、はじき飛ばされにくく、壁際でも粘れる</li>
+</ul>
+<p>同じ攻撃力でも、闘技場のどこで戦うかで結果が変わるので、ただ数字の大きい装備を付けるだけでは勝てない場面が出てきます。</p>
+<h2>戦いの決まりを変えた闘技</h2>
+<p>後から、場外に落とすと勝ちになる戦い、遠くから撃ち合う戦い、長く耐えた方が勝つ戦いといった、決まりのちがう闘技も足しました。決まりごとに装備の組み合わせを登録しておけるので、それぞれの闘技に合わせた剣闘士を育てる楽しみがあります。</p>
+<h2>装備を重ねて強くする</h2>
+<p>同じ装備がたくさん手に入ったときに、ただ売るだけではもったいないので、同じ装備を重ねて星を増やせるようにしました。めずらしい装備ほど一つ重ねたときの伸びは小さくし、ふつうの装備でも重ねればしっかり強くなるようにしています。お気に入りの見た目の装備を、最後まで使いつづけられるようにしたかったからです。</p>
+<h2>さいごに</h2>
+<p>1対1の決闘は、短い時間に見どころをぎゅっと詰めるのが大事だと考えています。迫る壁は、その見どころを毎回つくるための仕掛けです。壁に追いつめられてからの逆転を、ぜひ楽しんでください。</p>
+<div class="go">このゲームについて：<a href="/games/bloodsand/">BLOODSAND ― 血砂の剣闘士 のページ</a>（遊び方・攻略もこちらから）</div>
+<div class="more"><b>ほかの記事</b>
+<a class="card" href="/notes/oparts-frame-heat/"><b>OPARTS FRAME の「熱」と「ジェム」――撃ちつづけられない理由と、武器を育てる楽しさ</b><span>横に進む探索アクション OPARTS FRAME で、熱の仕組みとジェムの穴をどう考えて作ったかを説明します。</span></a>
+<a class="card" href="/notes/majobro-combo/"><b>マジョブロの「連携」の話――ひとりを育てるより、三人でつないだほうが強くなる理由</b><span>魔女の魔法で城をくずすマジョブロで、撃つ順番と属性の組み合わせをどう考えて作ったかを書きました。</span></a>
+<a class="card" href="/notes/evo-bite-parts/"><b>EVO BITE の進化の作り方――部位を組み合わせると実在の生き物になる仕組み</b><span>生き物を食べて進化していく EVO BITE で、部位の組み合わせから実在の生き物を見つける仕組みを説明します。</span></a>
+</div>
+<footer>運営：ruby-yama（rubygames）　／　<a href="/about/">運営者情報</a>　／　<a href="/privacy/">プライバシーポリシー</a>　／　<a href="/request/">お問い合わせ</a></footer></div></body></html>

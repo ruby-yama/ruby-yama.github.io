@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>マジョブロの「連携」の話――ひとりを育てるより、三人でつないだほうが強くなる理由｜rubygames</title>
+<meta name="description" content="魔女の魔法で城をくずすマジョブロで、撃つ順番と属性の組み合わせをどう考えて作ったかを書きました。">
+<link rel="canonical" href="https://rubygames.net/notes/majobro-combo/">
+<meta property="og:type" content="article"><meta property="og:title" content="マジョブロの「連携」の話――ひとりを育てるより、三人でつないだほうが強くなる理由"><meta property="og:description" content="魔女の魔法で城をくずすマジョブロで、撃つ順番と属性の組み合わせをどう考えて作ったかを書きました。"><meta property="og:image" content="https://rubygames.net/img/og.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<style>body{margin:0;background:#07090f;color:#e8ecf3;font-family:system-ui,-apple-system,'Hiragino Sans',sans-serif;line-height:1.95}
+.w{max-width:760px;margin:0 auto;padding:36px 20px 80px}a{color:#ff9a4a}
+.crumb{font-size:13px;color:#8b96a8}.crumb a{color:#8b96a8}
+h1{font-size:26px;line-height:1.45;margin:18px 0 8px}
+.meta{font-size:13px;color:#8b96a8;margin-bottom:26px}
+h2{font-size:19px;margin-top:38px;padding-left:10px;border-left:4px solid #ff7a1a}
+p,li{color:#cdd4de;font-size:15.5px}ul{padding-left:1.3em}
+.card{display:block;padding:16px 18px;margin:12px 0;border:1px solid rgba(255,255,255,.1);border-radius:6px;text-decoration:none;color:#e8ecf3}
+.card b{display:block;font-size:16px;margin-bottom:4px}.card span{font-size:13px;color:#8b96a8}
+.go{margin-top:34px;padding:16px 18px;border:1px solid rgba(255,122,26,.35);border-radius:6px}
+.more{margin-top:44px;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
+footer{margin-top:50px;font-size:13px;color:#8b96a8}</style>
+<meta name="google-adsense-account" content="ca-pub-1672050563696371">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1672050563696371" crossorigin="anonymous"></script>
+</head><body><div class="w">
+<p class="crumb"><a href="/">rubygames</a> ＞ <a href="/notes/">開発ノート</a></p>
+<h1>マジョブロの「連携」の話――ひとりを育てるより、三人でつないだほうが強くなる理由</h1>
+<div class="meta">2026/12/26　文：ruby-yama</div>
+<p>マジョブロは、魔女たちの魔法で積み木の城をくずすゲームです。城は物理の計算で組まれていて、柱を一本抜くと上の段がかたむき、となりの塔を巻きこんで崩れていきます。くずしたブロックの数で点が決まり、目標の点を超えればクリアです。</p>
+<p>この記事では、遊んだ方から「どの魔女を育てればいいの？」とよく聞かれるので、作った本人として答えを書いておきます。結論から言うと、ひとりだけを育てるより、三人を少しずつ育てて順番につなぐほうが点が伸びるように作っています。</p>
+<h2>最初は「ひとりで十分」になっていた</h2>
+<p>実は、出したばかりのころは、波の魔法を使う魔女ひとりを育てるだけで、ほとんどの城がくずせてしまいました。自動で遊ばせて点を比べると、ひとりに全部の育成をつぎこんだ方が、三人に分けるより高い点が出ていたのです。</p>
+<p>これでは、せっかく魔女ごとにちがう魔法を用意した意味がありません。そこで、いくつかの仕組みを足しました。</p>
+<h2>属性と弱点</h2>
+<p>魔女にはそれぞれ炎・水・氷・雷などの属性があり、城にも弱点と効きにくい属性が決まっています。弱点の魔法は強く、効きにくい魔法は弱くなります。ステージを選ぶ画面で弱点が見えるので、出撃する三人をその城に合わせて選ぶ楽しさが生まれました。</p>
+<h2>撃つ順番で決まる「連携」</h2>
+<p>さらに、前に撃った魔女と次に撃つ魔女の属性の組み合わせで、次の一発が強くなる「連携」を入れました。たとえば水のあとに氷を撃つと凍結、炎のあとに氷を撃つと熱衝撃、といった具合です。連携できる順番のときは魔女のカードが金色に光ります。</p>
+<ul>
+<li>一発目は、城の土台をゆるめる魔法を選ぶ</li>
+<li>二発目は、一発目と連携できる魔女を選ぶ</li>
+<li>三発目で、かたむいた城を大きく崩す</li>
+</ul>
+<p>この順番を考えるだけで、同じ三人でも点が大きく変わります。</p>
+<h2>倍率は「つなぐほど」伸びる</h2>
+<p>くずしたブロックが増えると倍率が上がりますが、ひとりで撃ちつづけると倍率の伸びがゆるやかになるように調整しました。反対に、別の魔女に交代してつなぐと、倍率がまた伸びはじめます。これで、ひとりを最強に育てるより、三人で役割を分けたほうが得をする形になりました。</p>
+<h2>物理だからこその楽しさと難しさ</h2>
+<p>物理で城をくずすゲームは、同じ場所に撃っても毎回少しずつちがう崩れ方をします。そこが一番の楽しさですが、作る側としては「撃つ前に城が勝手に倒れてしまう」問題に何度も悩まされました。今は、城を組んだあとにしばらく揺らして、勝手に動くブロックがあれば作り直す仕組みを入れています。</p>
+<p>これからも、魔女ごとの魔法がちゃんと出番を持てるように、城の種類や連携の組み合わせを増やしていくつもりです。</p>
+<div class="go">このゲームについて：<a href="/games/majobro/">マジョブロ のページ</a>（遊び方・攻略もこちらから）</div>
+<div class="more"><b>ほかの記事</b>
+<a class="card" href="/notes/oparts-frame-heat/"><b>OPARTS FRAME の「熱」と「ジェム」――撃ちつづけられない理由と、武器を育てる楽しさ</b><span>横に進む探索アクション OPARTS FRAME で、熱の仕組みとジェムの穴をどう考えて作ったかを説明します。</span></a>
+<a class="card" href="/notes/evo-bite-parts/"><b>EVO BITE の進化の作り方――部位を組み合わせると実在の生き物になる仕組み</b><span>生き物を食べて進化していく EVO BITE で、部位の組み合わせから実在の生き物を見つける仕組みを説明します。</span></a>
+<a class="card" href="/notes/yohaku-squeeze/"><b>YOHAKU の「ねじこみ」入門――消えている間に動かして、連鎖を自分でつくる</b><span>本の中でインクの怪物と戦うパズル YOHAKU で、連鎖とねじこみの決まりをわかりやすく説明します。</span></a>
+</div>
+<footer>運営：ruby-yama（rubygames）　／　<a href="/about/">運営者情報</a>　／　<a href="/privacy/">プライバシーポリシー</a>　／　<a href="/request/">お問い合わせ</a></footer></div></body></html>
