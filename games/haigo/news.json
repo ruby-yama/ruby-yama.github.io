@@ -1,0 +1,53 @@
+{
+ "news": [
+  {
+   "id": "wiki1229",
+   "from": "2026-12-29",
+   "ver": "1.0.17",
+   "pop": true,
+   "t": "攻略Wikiができました",
+   "b": "公式サイトに配合図書館の攻略Wikiを作りました。\n生きもの図鑑・進化・配合レシピ・本ごとのぬし・スキルや才能の一覧を見られます。\nゲームの中では、設定のいちばん下「公式サイトの攻略Wiki」からも開けます。",
+   "img": "https://rubygames.net/games/haigo/news/wiki.jpg",
+   "url": "https://rubygames.net/games/haigo/wiki/?from=haigo-news",
+   "btn": "攻略Wikiを見る",
+   "en": {
+    "t": "Strategy Wiki is open",
+    "b": "We opened a strategy wiki for Ink Beast Library on our site.\nSee every monster, evolutions, breeding recipes, the bosses of each book, skills and talents.\nYou can also open it from the bottom of Settings in the game.",
+    "btn": "Open the wiki",
+    "img": "https://rubygames.net/games/haigo/news/wiki_en.jpg"
+   }
+  },
+  {
+   "id": "gear1229",
+   "from": "2026-12-29",
+   "ver": "1.0.17",
+   "t": "ORANGE GEAR（はさみ撃ちRPG）",
+   "b": "同じ作者のゲームです。\n味方で敵をはさんで倒す、ドット絵とイラストのRPG。仲間の体に部品を組んで、はさみ撃ちの形を考えて戦います。\n無料で遊べます。",
+   "img": "https://rubygames.net/games/haigo/news/games.jpg",
+   "url": "https://apps.apple.com/jp/app/id6834894960",
+   "btn": "App Store で見る",
+   "en": {
+    "t": "ORANGE GEAR (tactics RPG)",
+    "b": "Another game by the same developer.\nTrap enemies between your allies to defeat them, and build parts onto your team.\nFree to play.",
+    "btn": "View on the App Store",
+    "img": "https://rubygames.net/games/haigo/news/games_en.jpg"
+   }
+  },
+  {
+   "id": "dive1229",
+   "from": "2026-12-29",
+   "ver": "1.0.17",
+   "t": "OPARTS DIVE（ロボのローグライト）",
+   "b": "同じ作者のゲームです。\nロボの機体に部品を詰めて回路を組み、遺跡の奥へ潜るローグライト。組み方しだいで攻撃が変わります。\n無料で遊べます。",
+   "img": "https://rubygames.net/games/haigo/news/games.jpg",
+   "url": "https://apps.apple.com/jp/app/id6824476093",
+   "btn": "App Store で見る",
+   "en": {
+    "t": "OPARTS DIVE (robot roguelite)",
+    "b": "Another game by the same developer.\nFit parts into your mech, link them into circuits and dive deep into the ruins.\nFree to play.",
+    "btn": "View on the App Store",
+    "img": "https://rubygames.net/games/haigo/news/games_en.jpg"
+   }
+  }
+ ]
+}
