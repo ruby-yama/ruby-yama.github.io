@@ -2,6 +2,7 @@
 // 足す時は EV に1行。from/to は日本時間で、to の日の0時に終わる。ためす時は ?day=2026-12-28
 (function () {
   var EV = [
+    { g: 'rc', from: '2026-12-31', to: '2027-01-21', s: '奪装機リコシェ 配信スタート（iPhone・無料）', u: '/games/ricochet/', b: '新作' },
     { g: 'og', from: '2026-12-21', to: '2026-12-28', s: 'ORANGE GEAR 陣営戦 はじまりました' },
     { g: 'op', from: '2026-12-22', to: '2026-12-29', s: 'OPARTS DIVE 陣営戦「共鳴の刻」開催中' },
     { g: 'og', from: '2026-12-07', to: '2026-12-28', s: 'ORANGE GEAR クリスマスガチャ 12/27まで' },
@@ -30,13 +31,13 @@
       '@media(max-width:1100px){#evbar a{display:none}#evbar a.on{display:block;overflow:hidden;text-overflow:ellipsis;max-width:100%}}@media(max-width:600px){#evbar{font-size:12px;padding:8px 10px}#evbar b{font-size:10px;padding:1px 6px;margin-right:5px}}';
     document.head.appendChild(css);
     bar.className = '';
-    bar.innerHTML = on.slice(0, 3).map(function (e, i) { return '<a href="' + (top ? '' : '/') + '#events"' + (i ? '' : ' class="on"') + '><b>開催中</b>' + e.s + '</a>'; }).join('');
+    bar.innerHTML = on.slice(0, 3).map(function (e, i) { return '<a href="' + (e.u || (top ? '' : '/') + '#events') + '"' + (i ? '' : ' class="on"') + '><b>' + (e.b || '開催中') + '</b>' + e.s + '</a>'; }).join('');
     var as = bar.children, k = 0;
     if (as.length > 1) setInterval(function () { as[k].className = ''; k = (k + 1) % as.length; as[k].className = 'on'; }, 4500);
   }
   var run = function () {
     var og = OG.filter(function (e) { return now < T(e.to); })[0];
-    document.querySelectorAll(on.length ? '.gnews' : '.x-none').forEach(function (n) { n.style.display = 'none'; });
+    document.querySelectorAll(on.some(function (e) { return !e.u; }) ? '.gnews' : '.x-none').forEach(function (n) { n.style.display = 'none'; });
     if (og && now >= T('2026-12-15')) document.querySelectorAll('[data-ev="og"]').forEach(function (n) { n.textContent = og.s; });
     var sec = document.getElementById('events'); if (!sec) return;
     var left = 0;

@@ -48,6 +48,24 @@
     "btn": "View on the App Store",
     "img": "https://rubygames.net/games/haigo/news/games_en.jpg"
    }
+  },
+  {
+   "id": "rico1231",
+   "from": "2026-12-31",
+   "to": "2027-01-21",
+   "ver": "1.0.17",
+   "pop": true,
+   "t": "新作「奪装機リコシェ」配信開始",
+   "b": "同じ作者の新しいゲームです。\n倒した敵の頭・胴・脚を奪って、自分だけのロボットを組み上げるドット絵のローグライト。はね返るほど強くなる弾で、機械のむれをくずします。\n指1本、1回5分。無料で遊べます。",
+   "img": "https://rubygames.net/games/haigo/news/rico.jpg",
+   "url": "https://apps.apple.com/jp/app/id6852645324",
+   "btn": "App Store で見る",
+   "en": {
+    "t": "New game: RICOCHET is out now",
+    "b": "A new game by the same developer (Japanese only).\nTake the heads, bodies and legs of the enemies you beat and build your own mech. Your shots get stronger every time they bounce.\nOne finger, five minutes a run. Free to play.",
+    "btn": "View on the App Store",
+    "img": "https://rubygames.net/games/haigo/news/rico_en.jpg"
+   }
   }
  ]
 }
